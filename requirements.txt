@@ -1,0 +1,10 @@
+pandas
+matplotlib
+streamlit>=1.50
+plotly
+openpyxl
+numpy
+pytest
+scikit-learn>=1.4
+joblib
+requests
