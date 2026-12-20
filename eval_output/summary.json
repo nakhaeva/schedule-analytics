@@ -1,0 +1,28 @@
+{
+ "total": {
+  "Внесено": 61,
+  "Найдено": 61,
+  "TP": 61,
+  "FP": 0,
+  "FN": 0
+ },
+ "streams": [
+  6,
+  6
+ ],
+ "traps": 26,
+ "dq_ok": true,
+ "rows": 294,
+ "forecast_next": [
+  "Fall 2025",
+  30.5
+ ],
+ "series": {
+  "Fall 2024": 20,
+  "Winter 2025": 32,
+  "Spring 2025": 25,
+  "Summer 2025": 28
+ },
+ "overload_flagged": 6,
+ "teachers": 40
+}

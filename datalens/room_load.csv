@@ -1,0 +1,19 @@
+room_id,busy_hours,load_percent
+Engineering Center 301,61.5,21.4
+Anderson Hall 102,58.5,20.3
+Engineering Center 310,55.5,19.3
+Chemistry Complex 110,55.5,19.3
+Anderson Hall 202,51.0,17.7
+Chemistry Complex 220,48.0,16.7
+Anderson Hall 103,43.5,15.1
+Engineering Center 302,42.0,14.6
+Chemistry Complex 210,42.0,14.6
+Anderson Hall 201,42.0,14.6
+Chemistry Complex 230,42.0,14.6
+Engineering Center 330,40.5,14.1
+Engineering Center 303,40.5,14.1
+Anderson Hall 203,33.0,11.5
+Chemistry Complex 120,31.5,10.9
+Chemistry Complex 130,28.5,9.9
+Engineering Center 320,28.5,9.9
+Anderson Hall 101,24.0,8.3
