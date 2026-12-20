@@ -1,0 +1,13 @@
+timestamp,source,status,records,checksum,detail
+2026-12-16T00:19:24,mock_api,успешно,10,02a1112f5e030593c9f26a5c70fe8ed824d5f03c98491c740f14d9f01e9fe3c0,успешно; новых записей: 10
+2026-12-16T00:19:58,mock_api,успешно,0,02a1112f5e030593c9f26a5c70fe8ed824d5f03c98491c740f14d9f01e9fe3c0,успешно; новых записей: 0
+2026-12-16T00:20:35,mock_api,успешно,0,02a1112f5e030593c9f26a5c70fe8ed824d5f03c98491c740f14d9f01e9fe3c0,успешно; новых записей: 0
+2026-12-16T00:20:36,mock_api,успешно,0,02a1112f5e030593c9f26a5c70fe8ed824d5f03c98491c740f14d9f01e9fe3c0,успешно; новых записей: 0
+2026-12-16T00:21:04,mock_api,успешно,0,02a1112f5e030593c9f26a5c70fe8ed824d5f03c98491c740f14d9f01e9fe3c0,успешно; новых записей: 0
+2026-12-16T00:21:45,open_meteo_api,ошибка/кэш,0,,"ошибка: Источник недоступен: https://geocoding-api.open-meteo.com/v1/search: HTTPSConnectionPool(host='geocoding-api.open-meteo.com', port=443): Max retries exceeded with url: /v1/search?name=%D0%9C%D0%BE%D1%81%D0%BA%D0%B2%D0%B0&count=1&language=ru&format=json (Caused by NameResolutionError(""HTTPSConnection(host='geocoding-api.open-meteo.com', port=443): Failed to resolve 'geocoding-api.open-meteo.com' ([Errno -2] Name or service not known)"")); новых дневных записей: 0"
+2026-12-16T00:21:47,mock_api,успешно,0,02a1112f5e030593c9f26a5c70fe8ed824d5f03c98491c740f14d9f01e9fe3c0,успешно; новых записей: 0
+2026-12-16T00:27:07,mock_api,успешно,0,02a1112f5e030593c9f26a5c70fe8ed824d5f03c98491c740f14d9f01e9fe3c0,успешно; новых записей: 0
+2026-12-16T00:28:48,mock_api,успешно,0,02a1112f5e030593c9f26a5c70fe8ed824d5f03c98491c740f14d9f01e9fe3c0,успешно; новых записей: 0
+2026-12-16T00:31:05,mock_api,успешно,0,02a1112f5e030593c9f26a5c70fe8ed824d5f03c98491c740f14d9f01e9fe3c0,успешно; новых записей: 0
+2026-12-16T00:31:07,mock_api,успешно,0,02a1112f5e030593c9f26a5c70fe8ed824d5f03c98491c740f14d9f01e9fe3c0,успешно; новых записей: 0
+2026-12-16T00:31:19,mock_api,успешно,0,02a1112f5e030593c9f26a5c70fe8ed824d5f03c98491c740f14d9f01e9fe3c0,успешно; новых записей: 0

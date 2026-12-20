@@ -1,0 +1,11 @@
+event_id,title,type,day,start_time,end_time,building_name,room,cancels_classes
+E001,Chess club,club,Thu,17:00,18:30,Chemistry Complex,210,no
+E002,Open day,event,Mon,15:30,16:30,Chemistry Complex,,yes
+E003,Guest lecture,lecture,Mon,11:00,12:00,Engineering Center,320,no
+E004,Robotics workshop,workshop,Wed,15:30,16:30,Anderson Hall,202,no
+E005,Career fair,event,Tue,12:30,13:30,Chemistry Complex,,yes
+E006,Math olympiad,competition,Thu,15:30,17:30,Anderson Hall,102,no
+E007,Student council,club,Wed,08:00,09:30,Chemistry Complex,210,no
+E008,Hackathon,event,Tue,14:00,15:30,Engineering Center,310,no
+E009,Language cafe,club,Wed,12:30,14:30,Chemistry Complex,110,no
+E010,Blood drive,event,Wed,11:00,12:30,Chemistry Complex,210,no

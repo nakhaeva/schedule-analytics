@@ -1,0 +1,11 @@
+event_id,title,type,day,start_time,end_time,building_name,room,cancels_classes,_row_hash
+E001,Chess club,club,Thu,17:00,18:30,Chemistry Complex,210,no,97f5d45fc55d633af12fe72ae3250a47e765ea6992ec31d39940beea38e5ff89
+E002,Open day,event,Mon,15:30,16:30,Chemistry Complex,,yes,45be6b6e82c8eac5225382fe26e8af0ed9593c8648a2aae611a9389096798a1f
+E003,Guest lecture,lecture,Mon,11:00,12:00,Engineering Center,320,no,a697e70892b18bee4af03356a1e280fafbf29f80e1d138c4b8bb6390af080cba
+E004,Robotics workshop,workshop,Wed,15:30,16:30,Anderson Hall,202,no,191076396d935e9223503b4a3c8d1207f71312e315e4d5c18551d27b270a5f6f
+E005,Career fair,event,Tue,12:30,13:30,Chemistry Complex,,yes,d5208f886b83263584512365415c067f07a7fb0987ecb7ec2daf6855c12bc97e
+E006,Math olympiad,competition,Thu,15:30,17:30,Anderson Hall,102,no,6dae173e76bf57198389bfedfbebdde85c8552868b276931b3bd239661142fd5
+E007,Student council,club,Wed,08:00,09:30,Chemistry Complex,210,no,9c64bba66b2c515a6d5f259cf5f3931355e205e85948a0e4554ec275d15fb65b
+E008,Hackathon,event,Tue,14:00,15:30,Engineering Center,310,no,8f280a5bbfb69c0315bf6c53175b64e7c2735d663bdc670e363b6b466425a77c
+E009,Language cafe,club,Wed,12:30,14:30,Chemistry Complex,110,no,0754e116ea61252112059fe8610fb38e49344d8d305b895e1deddf26f859c664
+E010,Blood drive,event,Wed,11:00,12:30,Chemistry Complex,210,no,f47147ddb92a1b9ada2dd6550e82ce10dd6d01f45fad2e9e35de7659e49bc301

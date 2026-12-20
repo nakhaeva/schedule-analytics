@@ -1,0 +1,115 @@
+{
+  "updated_at": "2026-12-15",
+  "events": [
+    {
+      "event_id": "E001",
+      "title": "Chess club",
+      "type": "club",
+      "day": "Thu",
+      "start_time": "17:00",
+      "end_time": "18:30",
+      "building_name": "Chemistry Complex",
+      "room": "210",
+      "cancels_classes": "no"
+    },
+    {
+      "event_id": "E002",
+      "title": "Open day",
+      "type": "event",
+      "day": "Mon",
+      "start_time": "15:30",
+      "end_time": "16:30",
+      "building_name": "Chemistry Complex",
+      "room": "",
+      "cancels_classes": "yes"
+    },
+    {
+      "event_id": "E003",
+      "title": "Guest lecture",
+      "type": "lecture",
+      "day": "Mon",
+      "start_time": "11:00",
+      "end_time": "12:00",
+      "building_name": "Engineering Center",
+      "room": "320",
+      "cancels_classes": "no"
+    },
+    {
+      "event_id": "E004",
+      "title": "Robotics workshop",
+      "type": "workshop",
+      "day": "Wed",
+      "start_time": "15:30",
+      "end_time": "16:30",
+      "building_name": "Anderson Hall",
+      "room": "202",
+      "cancels_classes": "no"
+    },
+    {
+      "event_id": "E005",
+      "title": "Career fair",
+      "type": "event",
+      "day": "Tue",
+      "start_time": "12:30",
+      "end_time": "13:30",
+      "building_name": "Chemistry Complex",
+      "room": "",
+      "cancels_classes": "yes"
+    },
+    {
+      "event_id": "E006",
+      "title": "Math olympiad",
+      "type": "competition",
+      "day": "Thu",
+      "start_time": "15:30",
+      "end_time": "17:30",
+      "building_name": "Anderson Hall",
+      "room": "102",
+      "cancels_classes": "no"
+    },
+    {
+      "event_id": "E007",
+      "title": "Student council",
+      "type": "club",
+      "day": "Wed",
+      "start_time": "08:00",
+      "end_time": "09:30",
+      "building_name": "Chemistry Complex",
+      "room": "210",
+      "cancels_classes": "no"
+    },
+    {
+      "event_id": "E008",
+      "title": "Hackathon",
+      "type": "event",
+      "day": "Tue",
+      "start_time": "14:00",
+      "end_time": "15:30",
+      "building_name": "Engineering Center",
+      "room": "310",
+      "cancels_classes": "no"
+    },
+    {
+      "event_id": "E009",
+      "title": "Language cafe",
+      "type": "club",
+      "day": "Wed",
+      "start_time": "12:30",
+      "end_time": "14:30",
+      "building_name": "Chemistry Complex",
+      "room": "110",
+      "cancels_classes": "no"
+    },
+    {
+      "event_id": "E010",
+      "title": "Blood drive",
+      "type": "event",
+      "day": "Wed",
+      "start_time": "11:00",
+      "end_time": "12:30",
+      "building_name": "Chemistry Complex",
+      "room": "210",
+      "cancels_classes": "no"
+    }
+  ]
+}
